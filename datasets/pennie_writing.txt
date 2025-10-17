@@ -1,4 +1,4 @@
-Limitations: 
+Data Limitations: 
 1. We filtered by is_open to remove all closed businesses since we believe that those won’t 
 represent very accurate numbers on performance rating for a restaurant. Additionally, based on 
 time frame it is possible that they have been closed for a while and have been replaced by new 
@@ -82,11 +82,17 @@ Data Description:
 
 
 ○ What preprocessing was done, and how did the data come to be in the form that you are using?
-
+    We have several categorical variables
 
 ○ If people are involved, were they aware of the data collection and if so, what purpose did 
 they expect the data to be used for?
-
+    We did not use any surveys so no people were involved, aside from the reviews pulled from
+    Google, but there were no names/usernames or written reviews included in our cleaned data.
+    We only took into account their ratings for the restaurants visited, and presumably when 
+    they posted their review to Google they were expecting it to be used by others to judge how
+    good a restaurant is. 
 
 ○ Where can your raw source data be found, if applicable? Provide a link to the raw data 
 (hosted on Github, in a Cornell Google Drive or Cornell Box)
+    The restaurants.csv file is our raw data pulled from Google that we used the API to get. 
+    This data is from customers' reviews on Google Maps.
