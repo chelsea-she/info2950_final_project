@@ -1,27 +1,23 @@
 Data Limitations: 
-1. We filtered by is_open to remove all closed businesses since we believe that those won’t 
-represent very accurate numbers on performance rating for a restaurant. Additionally, based on 
-time frame it is possible that they have been closed for a while and have been replaced by new 
-businesses, so it could
-
-2. If the number of reviews is below 5 (10??? We can adjust this number perhaps), then the 
+//TODO: add impacts on people from data limitations
+1. If the number of reviews is below 5 (10??? We can adjust this number perhaps), then the 
 average review for the restaurant will be heavily skewed based on a single person’s experience. 
 This allows for potential misrepresentations of the restaurant and its quality or performance 
 when compared to restaurants with many reviews averaged out. 
 
-3. Filtered by “Restaurants” or “Food” to get a larger list. Initially we considered only 
+2. Filtered by “Restaurants” or “Food” to get a larger list. Initially we considered only 
 filtering by “Restaurants” but that only gave us ~9000 restaurants, which didn’t feel like an 
 adequate amount for our analysis, especially if we wanted to continue filtering and cleaning our 
 dataset. 
 
-4. Too few restaurants in dataset → we thought there must be an issue with the way we were 
+3. Too few restaurants in dataset → we thought there must be an issue with the way we were 
 filtering (might have gotten rid of too many businesses that actually were restaurants because 
 of the specific way we were filtering)
 
-5. We included Google API data for average ratings for restaurants because the Yelp dataset 
+4. We included Google API data for average ratings for restaurants because the Yelp dataset 
 only went by .5 steps
 
-6. We used an API to get the google places data, but this resulted in a cost for us that we needed
+5. We used an API to get the google places data, but this resulted in a cost for us that we needed
 to mitigate, so we decided to limit the number of cities and restaurants from each city that we
 are evaluating. Originally, we planned to do 100 cities based on the top 250 most populous cities
 with 160 restaurants from each city (found by running code that would pull from different 
