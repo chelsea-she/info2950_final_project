@@ -36,8 +36,32 @@ Data Description:
 
     In the analysis-ready dataset we created, we merged the most relevant content from each of the
     datasets mentioned above. Each of the observations is a restaurant that can be found on Google
-    Maps, and some of the most relevant attributes to our research question include ratings, price 
-    level, cuisine type, location, and population density. 
+    Maps. These are the attributes we chose to include:
+    1. Name: The name of the restaurant, as seen on Google Maps.
+    2. City: The city the restaurant is located in. We merged the Google Places and population  
+    datasets on a combination of the city and state. 
+    3. State: The state the restaurant is located in. We merged the Google Places and population  
+    datasets on a combination of the city and state. 
+    4. Rating: The star rating of the restaurant. Google Maps takes rating values from 1 to 5
+    in increments of 0.1 (1.0, 1.1, 1.2,..., 4.9, 5.0). 
+    5. Price: The price on Google Maps is a categorical variable, representing the price range,
+    or level, of a restaurant, rather than numerical prices. PRICE_LEVEL_INEXPENSIVE corresponds 
+    to one dollar sign on Google Maps ($), PRICE_LEVEL_MODERATE corresponds to two dollar signs 
+    ($$), and so on. In total, there are four different price levels. 
+    6. Ratings_Count: The total number of ratings that have been given to a restaurant. 
+    7. Tags: Categories that can be used to describe a restaurant in more detail. Can include 
+    cuisine type, formality level, type of establishment (e.g., diner, bar, buffet), etc. 
+    8. Cuisine: The first category in a restaurant's list of Tags that describes what cuisine the
+    restaurant serves, i.e., a restaurant's primary cuisine. For example, McDonald's has Cuisine
+    fast_food_restaurant. 
+    9. DensityPerMile: The population density of the city the restaurant is located in, measured
+    in people per square mile. 
+    10. Rank: The ranked population of the city the restaurant is located in. For example, a 
+    restaurant in New York City is associated with a Rank of 1, because New York City is the most
+    populated city in the United States. 
+    11. Population: The population of the city the restaurant is located in.
+    12. Latitude: The latitude of the city the restaurant is located in.
+    13. Longitude: The longitude of the city the restaurant is located in.
 
 ○ Why was this dataset created?
     The Google Places API was created to grant developers access to Google's collection of data on
