@@ -82,7 +82,7 @@ Data Description:
 
 
 ○ What preprocessing was done, and how did the data come to be in the form that you are using?
-    We have several categorical variables
+    We have several categorical variables (cuisine type, city, etc.) that we created dummy variables for.
 
 ○ If people are involved, were they aware of the data collection and if so, what purpose did 
 they expect the data to be used for?
