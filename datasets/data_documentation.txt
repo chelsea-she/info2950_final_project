@@ -1,18 +1,21 @@
 Data Limitations: 
 //TODO: add impacts on people from data limitations
-1. If the number of reviews is below 5 (10??? We can adjust this number perhaps), then the 
-average review for the restaurant will be heavily skewed based on a single person’s experience. 
-This allows for potential misrepresentations of the restaurant and its quality or performance 
-when compared to restaurants with many reviews averaged out. 
+//TODO: add where Chelsea pulled the city data from
 
-2. Filtered by “Restaurants” or “Food” to get a larger list. Initially we considered only 
+1. If the number of reviews is very low, then the average review for the restaurant will be 
+heavily skewed based on a single person’s experience. 
+This allows for potential misrepresentations of the restaurant and its quality or performance 
+when compared to restaurants with many reviews averaged out. There is a large potential impact 
+on the city restaurant landscape__________________________
+
+2. We filtered by “Restaurants” or “Food” to get a larger list. Initially we considered only 
 filtering by “Restaurants” but that only gave us ~9000 restaurants, which didn’t feel like an 
 adequate amount for our analysis, especially if we wanted to continue filtering and cleaning our 
 dataset. 
 
-3. Too few restaurants in dataset → we thought there must be an issue with the way we were 
-filtering (might have gotten rid of too many businesses that actually were restaurants because 
-of the specific way we were filtering)
+3. There were too few restaurants in dataset so we thought there must be an issue with the way we 
+were filtering (might have gotten rid of too many businesses that actually were restaurants 
+because of the specific way we were filtering)
 
 4. We included Google API data for average ratings for restaurants because the Yelp dataset 
 only went by .5 steps
@@ -21,7 +24,8 @@ only went by .5 steps
 to mitigate, so we decided to limit the number of cities and restaurants from each city that we
 are evaluating. Originally, we planned to do 100 cities based on the top 250 most populous cities
 with 160 restaurants from each city (found by running code that would pull from different 
-lattitude and longitudes within the city of interest), but we narrowed it down to 46 cities with
+latitude and longitudes within the city of interest), but we narrowed it down to 46 cities 
+with
 
 
 Data Description:
@@ -114,5 +118,7 @@ they expect the data to be used for?
 
 ○ Where can your raw source data be found, if applicable? Provide a link to the raw data 
 (hosted on Github, in a Cornell Google Drive or Cornell Box)
-    The restaurants.csv file is our raw data pulled from Google that we used the API to get. 
-    This data is from customers' reviews on Google Maps.
+    The restaurants.csv file is our raw data pulled from Google that we used the API to get. This 
+    data is from customers' reviews on Google Maps. The largest-us-cities-by-population-2025.csv
+    file is the raw data pulled from World Population Review with the information of the first 351
+    most populated cities in the United States.
